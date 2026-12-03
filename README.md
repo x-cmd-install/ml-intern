@@ -34,7 +34,7 @@ Total: **54,836** lines of code across **184** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,771 · **Forks**: 1,185 · **Open issues**: 56 · **Contributors**: 22
+- **Stars**: 10,769 · **Forks**: 1,185 · **Open issues**: 56 · **Contributors**: 22
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **54,836** lines of code across **184** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-02 | 0 | 4 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-04 | 0 | 34 | 0 | 8 | 0 | 20 |
-| 360d | 2025-12-06 | 0 | 168 | 0 | 56 | 0 | 428 |
-| last720d | 2024-12-11 | 0 | 168 | 0 | 56 | 0 | 495 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-04 | 0 | 4 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-06 | 0 | 32 | 0 | 8 | 0 | 20 |
+| 360d | 2025-12-08 | 0 | 168 | 0 | 56 | 0 | 428 |
+| last720d | 2024-12-13 | 0 | 168 | 0 | 56 | 0 | 495 |
 
 ## Improve this data
 
@@ -60,4 +60,4 @@ Install metadata for ml-intern lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:19:51Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:19:40Z._
